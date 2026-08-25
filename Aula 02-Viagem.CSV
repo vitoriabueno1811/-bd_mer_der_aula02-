@@ -1,0 +1,6 @@
+|Id_Viagem,id_Motorista,id_Veiculo,id_Rota,Data_saida,Status|
+|-||-||-||-||-|
+|1001,1,101,501,02/08/2026,Em andamento|
+|1002,2,102,502,21/08/2026,Planejada|
+|1003,3,103,503,18/08/2026,Concluida|
+
