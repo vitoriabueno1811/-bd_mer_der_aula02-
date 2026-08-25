@@ -1,5 +1,7 @@
 # -bd_mer_der_aula02-
 
+Dicionário de Dados
+
 |Entidade|Atributo|Tipo|Tamanho|Descricao|
 |-|-|-|-|-|
 |Motorista|id|int|11|Chave primaria do Motorista|
